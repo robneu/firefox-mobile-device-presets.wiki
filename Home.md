@@ -35,7 +35,7 @@ All devices marked verified have been tested as accurate by someone with an actu
 * Google Nexus 7 v2
 * Google Nexus 7 v1
 * Samsung Galaxy Tab
-* Samsung Galaxy Tab 2 7\
+* Samsung Galaxy Tab 2 7
 * LG G Pad 8.3
 * Amazon Kindle Fire HD 8.9
 * Amazon Kindle Fire HD 7
